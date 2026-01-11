@@ -40,7 +40,7 @@ The result of the build process should create a folder structure as follows:
 ```
 
 
-Below is an example:
+Below is an exatple:
 ```
 .
 └── build

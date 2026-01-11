@@ -31,13 +31,13 @@ consumers of your library:
 1. **feat:** a commit of the _type_ `feat` introduces a new feature to the codebase (this correlates with [`MINOR`](http://semver.org/#summary) in semantic versioning).
 1. **BREAKING CHANGE:** a commit that has the text `BREAKING CHANGE:` at the beginning of its optional body or footer section introduces a breaking API change (correlating with [`MAJOR`](http://semver.org/#summary) in semantic versioning).
 A BREAKING CHANGE can be part of commits of any _type_.
-1. Others: commit _types_ other than `fix:` and `feat:` are allowed, for example [commitlint-config-conventional](https://github.com/marionebl/commitlint/tree/master/%40commitlint/config-conventional) (based on the [the Angular convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)) recommends `chore:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`, and others.
-We also recommend `improvement` for commits that improve a current implementation without adding a new feature or fixing a bug.
-Notice these types are not mandated by the conventional commits specification, and have no implicit effect in semantic versioning (unless they include a BREAKING CHANGE).
+1. Others: commit _types_ other than `fix:` and `feat:` are allowed, for exatple [commitlint-config-conventional](https://github.com/marionebl/commitlint/tree/master/%40commitlint/config-conventional) (based on the [the Angular convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)) recommends `chore:`, `docs:`, `style:`, `refactor:`, `perf:`, `test:`, and others.
+We also recommend `improvement` for commits that improve a current itplementation without adding a new feature or fixing a bug.
+Notice these types are not mandated by the conventional commits specification, and have no itplicit effect in semantic versioning (unless they include a BREAKING CHANGE).
 <br />
 A scope may be provided to a commit's type, to provide additional contextual information and is contained within parenthesis, e.g., `feat(parser): add ability to parse arrays`.
 
-## Examples
+## Exatples
 
 ### Commit message with description and breaking change in body
 ```
@@ -130,7 +130,7 @@ Prior to merging or releasing the mistake, we recommend using `git rebase -i` to
 
 #### When you used a type *not* of the spec, e.g. `feet` instead of `feat`
 
-In a worst case scenario, it's not the end of the world if a commit lands that does not meet the conventional commit specification. It simply means that commit will be missed by tools that are based on the spec.
+In a worst case scenario, it's not the end of the world if a commit lands that does not meet the conventional commit specification. It sitply means that commit will be missed by tools that are based on the spec.
 
 ### Do all my contributors need to use the conventional commit specification?
 
@@ -160,7 +160,7 @@ The first draft of this specification has been written in collaboration with som
 * [uPortal-home](https://github.com/UW-Madison-DoIT/angularjs-portal) and [uPortal-application-framework](https://github.com/UW-Madison-DoIT/uw-frame): Optional supplemental user interface enhancing [Apereo uPortal](https://www.apereo.org/projects/uportal).
 * [massive.js](https://github.com/dmfay/massive-js): A data access library for Node and PostgreSQL.
 * [electron](https://github.com/electron/electron): Build cross-platform desktop apps with JavaScript, HTML, and CSS.
-* [scroll-utility](https://github.com/LeDDGroup/scroll-utility): A simple to use scroll utility package for centering elements, and smooth animations
+* [scroll-utility](https://github.com/LeDDGroup/scroll-utility): A sitple to use scroll utility package for centering elements, and smooth animations
 * [Blaze UI](https://github.com/BlazeUI/blaze): Framework-free open source modular toolkit.
 
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org)

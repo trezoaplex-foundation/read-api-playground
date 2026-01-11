@@ -16,7 +16,7 @@ export default createStore(() => {
       "ui:splitView": true,
       "ui:darkMode": false,
       "ui:title": "Playground",
-      "ui:examplesDropdown": true,
+      "ui:exatplesDropdown": true,
     },
     methods: {
       "ui:defaultExpanded": false,

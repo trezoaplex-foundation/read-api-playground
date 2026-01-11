@@ -25,7 +25,7 @@ If there are features that do not exist yet, we are definitely open to feature r
 
 ## Contributing Code and Documentation Changes
 
-Bug fixes, patches and new features are welcome. Please find or open an issue about it first. Talk about what exactly want to do, someone may already be working on it, or there might be some issues that you need to be aware of before implementing the fix.
+Bug fixes, patches and new features are welcome. Please find or open an issue about it first. Talk about what exactly want to do, someone may already be working on it, or there might be some issues that you need to be aware of before itplementing the fix.
 
 There are many ways to fix a problem and it is important to find the best approach before writing a ton of code.
 

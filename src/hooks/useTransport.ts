@@ -30,7 +30,7 @@ export const defaultTransports: ITransport[] = [
           ],
         },
       },
-      examples: [
+      exatples: [
         {
           headers: {
           },

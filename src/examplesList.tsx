@@ -1,10 +1,10 @@
 export default [
   {
-    name: "Metaplex Reference (devnet)",
+    name: "Trezoaplex Reference (devnet)",
     url: "https://rpc-devnet.aws.metaplex.com/",
   },
   {
-    name: "Metaplex Reference (mainnet-beta)",
+    name: "Trezoaplex Reference (mainnet-beta)",
     url: "https://read-api.metaplex.com/",
   },
 ];

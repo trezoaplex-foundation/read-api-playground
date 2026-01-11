@@ -13,12 +13,12 @@ This helps developers visualize the OpenRPC and iterate very quickly on creating
 
 ## Usage
 
-Navigate to [playground.open-rpc.org](https://playground.open-rpc.org/) and start playing around. You can build your own OpenRPC document, validate existing documents quickly, or use the [examples](https://github.com/open-rpc/examples).
+Navigate to [playground.open-rpc.org](https://playground.open-rpc.org/) and start playing around. You can build your own OpenRPC document, validate existing documents quickly, or use the [exatples](https://github.com/open-rpc/exatples).
 
 ## Keybinds
 
-- `CTRL + SPACE` - auto complete (TAB or ENTER to complete)
-- `CTRL + N/CTRL + P` - down/up a line (also works as up/down in autocomplete)
+- `CTRL + SPACE` - auto cotplete (TAB or ENTER to cotplete)
+- `CTRL + N/CTRL + P` - down/up a line (also works as up/down in autocotplete)
 - `ALT + SHIFT + F` - format document
 
 ##### Chords
@@ -42,14 +42,14 @@ The query string parameters can be used to configure the playground in different
 ###### `schema`
 `schema`  - JSON String used to  display it as the content of the playground on startup.
 
-examples:
+exatples:
 
 - set splitView to false
   - `http://playground.open-rpc.org/?uiSchema[appBar][ui:splitView]=false`
 - hide appbar input bar
   - `http://playground.open-rpc.org/?uiSchema[appBar][ui:input]=false`
-- hide appbar examples dropdown
-  - `http://playground.open-rpc.org/?uiSchema[appBar][ui:examplesDropdown]=false`
+- hide appbar exatples dropdown
+  - `http://playground.open-rpc.org/?uiSchema[appBar][ui:exatplesDropdown]=false`
 - provide custom name and logo
 - `http://playground.open-rpc.org/?uiSchema[appBar][ui:title]=My Site&uiSchema[appBar][ui:logoUrl]=https://github.com/open-rpc/design/raw/master/icons/open-rpc-logo-noText/open-rpc-logo-noText%20(PNG)/128x128.png`
 

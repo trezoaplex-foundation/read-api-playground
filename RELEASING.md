@@ -63,7 +63,7 @@ A project MUST be tagged with the semantic versioning scheme from [VERSIONING.md
 
 For each of the desired release targets, prepare and push the release.
 
-#### Example Release Targets
+#### Exatple Release Targets
 
 1. Github
 2. Docker Hub
