@@ -1,5 +1,5 @@
 export default async () => {
-  const response = await fetch("https://rpc-devnet.aws.metaplex.com/", {
+  const response = await fetch("https://rpc-devnet.aws.trezoaplex.com/", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
