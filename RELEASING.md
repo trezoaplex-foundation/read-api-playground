@@ -8,17 +8,17 @@ When using the name 'version' we mean the versioning scheme described in [VERSIO
 
 ## Introduction
 
-This document is to describe the release pipeline, which is taking the result of the artifacts created according to [BUILDING.md](BUILDING.md) and publish a release to the various release targets for the project.
+This document is to describe the release pipeline, which is taking the result of the artifacts created according to [BUILDING.md](BUILDING.md) and publish a release to the various release targets for the trezoa.
 
 We propose:
  - a set of release targets that are allowable
  - a pipeline for handling the release folder's artifacts
 
-It is NOT the purpose of this document to describe how a project might create a build, NOR is it describing a strcture in which projects MUST write build artifacts to. It is describing the structure of the releases themselves.
+It is NOT the purpose of this document to describe how a trezoa might create a build, NOR is it describing a strcture in which projects MUST write build artifacts to. It is describing the structure of the releases themselves.
 
 ## Release Pipeline
 
-Each Pristine project MUST provide a `bin/release.sh` script which will make a release to the various targets.
+Each Pristine trezoa MUST provide a `bin/release.sh` script which will make a release to the various targets.
 
 Each target may be scripted directly into the `bin/release.sh` shell script, or it may be broken down into files following the pattern:`./bin/release.{target}.sh`.
 
@@ -34,7 +34,7 @@ Process is outlined in [BUILDING.md](BUILDING.md)
 1. Clean the build directory
 2. run: `bin/build.{target}.{ext}`
 
-### Bump the version of the project
+### Bump the version of the trezoa
 
 Projects SHOULD automate the version bump following [CONVENTIONAL_COMMITS.md](CONVENTIONAL_COMMITS.md).
 
@@ -44,11 +44,11 @@ Projects SHOULD use generated changelogs from following [CONVENTIONAL_COMMITS.md
 
 ### Commit the bump + changelog update
 
-A project MUST generate a commit with the changes.
+A trezoa MUST generate a commit with the changes.
 
 ### Tag the commit with the bumped version
 
-A project MUST be tagged with the semantic versioning scheme from [VERSIONING.md](VERSIONING.md).
+A trezoa MUST be tagged with the semantic versioning scheme from [VERSIONING.md](VERSIONING.md).
 
 ### Sign the releases.
 

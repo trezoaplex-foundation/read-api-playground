@@ -146,7 +146,7 @@ The first draft of this specification has been written in collaboration with som
 * [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog): a set of tools for parsing conventional commit messages from git histories.
 * [bumped](https://bumped.github.io): a tool for releasing software that makes it easy to perform actions before and after releasing a new version of your software.
 * [unleash](https://github.com/netflix/unleash): a tool for automating the software release and publishing lifecycle.
-* [lerna](https://github.com/lerna/lerna): a tool for managing monorepos, which grew out of the Babel project.
+* [lerna](https://github.com/lerna/lerna): a tool for managing monorepos, which grew out of the Babel trezoa.
 
 ## Tooling for Conventional Commits
 
@@ -165,4 +165,4 @@ The first draft of this specification has been written in collaboration with som
 
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org)
 
-_want your project on this list?_ [send a pull request](https://github.com/conventional-changelog/conventionalcommits.org/pulls).
+_want your trezoa on this list?_ [send a pull request](https://github.com/conventional-changelog/conventionalcommits.org/pulls).

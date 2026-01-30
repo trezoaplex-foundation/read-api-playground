@@ -6,9 +6,9 @@ This document is licensed under [The Apache License, Version 2.0](https://www.ap
 
 ## Introduction
 
-This document is to describe the functionality a project MUST provide in terms of creating build artifacts. It also describes the structure in which project's MUST write build artifacts in.
+This document is to describe the functionality a trezoa MUST provide in terms of creating build artifacts. It also describes the structure in which trezoa's MUST write build artifacts in.
 
-A project MUST provide:
+A trezoa MUST provide:
 
  - a folder name convention for build artifacts
  - a folder structure for the above-mentioned build artifacts folder
@@ -24,8 +24,8 @@ It is the responsibilty of the build tooling to write artifacts to the appropria
 
 ## Build Folder Name
 
-The cannonical folder for builds SHALL be named `build` and be located at the root of the project repository.
-Each project MUST `git ignore` the `build` folder.
+The cannonical folder for builds SHALL be named `build` and be located at the root of the trezoa repository.
+Each trezoa MUST `git ignore` the `build` folder.
 
 ## Build Folder Structure
 
@@ -36,7 +36,7 @@ The result of the build process should create a folder structure as follows:
 .
 └── build
     └── {target}
-        └── {project-name}.{ext}
+        └── {trezoa-name}.{ext}
 ```
 
 
@@ -50,7 +50,7 @@ Below is an exatple:
 
 ## Build Targets
 
-Below is a list of suggested targets for a project
+Below is a list of suggested targets for a trezoa
 1. windows
 2. linux
 3. macos
@@ -59,13 +59,13 @@ Below is a list of suggested targets for a project
 
 Each release target MUST have a `bin/build.{target}.{ext}` file.
 
-The result of this is that every project MUST produce a build for each target when the following command is invoked:
+The result of this is that every trezoa MUST produce a build for each target when the following command is invoked:
 
 ```
 bin/build.{target}.{ext}
 ```
 
-The file MUST be placed in the project's `bin` directory.
+The file MUST be placed in the trezoa's `bin` directory.
 
 ## Build Pipeline
 
