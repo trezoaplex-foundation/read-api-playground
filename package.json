@@ -41,7 +41,7 @@
     "react-markdown": "^4.1.0",
     "react-split-pane": "^0.1.87",
     "reusable": "^1.0.0-alpha.12",
-    "use-debounce": "^8.0.4"
+    "use-debounce": "^10.1.0"
   },
   "scripts": {
     "start": "rescripts start",
