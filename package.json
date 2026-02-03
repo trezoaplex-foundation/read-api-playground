@@ -57,7 +57,7 @@
   ],
   "devDependencies": {
     "@rescripts/cli": "0.0.13",
-    "@rescripts/utilities": "0.0.6",
+    "@rescripts/utilities": "0.0.8",
     "@types/classnames": "^2.2.9",
     "@types/css-mediaquery": "^0.1.0",
     "@types/jest": "^24.0.23",
